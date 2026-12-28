@@ -8,6 +8,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 find_package(SDL2 REQUIRED)
 find_package(SDL2_ttf REQUIRED)
+find_package(SDL2_image REQUIRED)
 
 file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS
     "${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp"
@@ -22,6 +23,7 @@ target_include_directories(MyGame PRIVATE
 target_link_libraries(MyGame PRIVATE
     SDL2::SDL2
     SDL2_ttf::SDL2_ttf
+    SDL2_image::SDL2_image
 )
 
 add_custom_command(TARGET MyGame POST_BUILD
