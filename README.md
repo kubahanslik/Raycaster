@@ -3,6 +3,8 @@ A Woflenstein style raycasting engine with working 3D projection and texture app
 
 Project was created as a final programming project in 2024.
 
+<img src="raycaster.png">
+
 ## Build
 ```shell
 cmake -B build
