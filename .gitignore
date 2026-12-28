@@ -1,5 +1,7 @@
 build/
+cmake-build-debug/
 
+.idea/
 SDL2.dll
 SDL2_image.dll
 Doom.vcxproj
