@@ -9,4 +9,5 @@ Project was created as a final programming project in 2024.
 ```shell
 cmake -B build
 cmake --build build
+ln -s ../assets build/assets
 ```
