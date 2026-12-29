@@ -6,8 +6,8 @@ InfoBar::InfoBar(SDL_Renderer* renderer, Player& player) : renderer(renderer), p
     hp_container.x = 0;
     hp_container.y = WINDOW_HEIGHT - hp_container.h;
 
-    for (const auto& entry : std::filesystem::directory_iterator("assets/sprites/numbers")) {
-        SDL_Surface* surface = IMG_Load(&entry.path().string()[0]);
+    for (char x = '0'; x <= '9'; x++) {
+        SDL_Surface* surface = IMG_Load(("assets/sprites/numbers/" + std::string(1, x) + ".png").c_str());
 
         number_textures.push_back(SDL_CreateTextureFromSurface(renderer, surface));
 
